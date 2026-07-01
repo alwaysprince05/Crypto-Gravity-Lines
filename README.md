@@ -3,6 +3,8 @@
 > **Author:** [Prince Maurya](https://github.com/alwaysprince05)
 > **License:** MIT © 2026 Prince Maurya
 
+![Crypto Gravity Lines Dashboard](dashboard.png)
+
 Crypto Gravity Lines is a Python project that visualizes how cryptocurrency prices are dynamically attracted to key support and resistance levels — like gravitational fields. It uses **machine learning (clustering)** to detect these levels and renders them as animated, neon-glowing "gravity lines" with a futuristic dark-mode aesthetic.
 
 ---
